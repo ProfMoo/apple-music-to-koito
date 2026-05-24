@@ -1,0 +1,13 @@
+input/
+*.musiclibrary/
+*.musicdb
+
+output/*.json
+!output/.gitkeep
+
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+.idea/
+.vscode/
