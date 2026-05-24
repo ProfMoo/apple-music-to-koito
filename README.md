@@ -7,7 +7,7 @@ Limitations detailed [below](#limitations) - this system is... OK.
 ## Usage
 
 ```sh
-python3 applemusic2koito.py
+python3 apple-music-to-koito.py
 ```
 
 Default behavior:
@@ -18,8 +18,8 @@ Default behavior:
 Or pass a specific library package or raw `Library.musicdb` file:
 
 ```sh
-python3 applemusic2koito.py "/path/to/Music Library.musiclibrary"
-python3 applemusic2koito.py "/path/to/Library.musicdb"
+python3 apple-music-to-koito.py "/path/to/Music Library.musiclibrary"
+python3 apple-music-to-koito.py "/path/to/Library.musicdb"
 ```
 
 For this repo, put local Apple Music exports under `input/`.
